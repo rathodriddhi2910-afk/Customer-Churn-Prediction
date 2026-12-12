@@ -1,0 +1,5 @@
+#Important Libraries for the project
+pandas
+scikit-learn
+joblib
+xgboost
